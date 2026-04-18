@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>200 Receitas de Crochê em Vídeo — Biquínis, Bolsas, Vestidos e Conjuntos</title>
+  <meta name="description" content="200 receitas de crochê 100% em vídeo, passo a passo. Biquínis, cropeds, bolsas, vestidos e conjuntos. Acesso imediato via PIX. Garantia de 7 dias." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-main:       #FBF8F5;
+      --bg-secondary:  #F5EDE4;
+      --primary:       #C4622D;
+      --primary-dark:  #9B3A1E;
+      --accent-light:  #F5E6D3;
+      --trust-green:   #2D7A50;
+      --text-main:     #1C1410;
+      --text-muted:    #8A7060;
+      --border:        #EAD8CC;
+      --dark-bg:       #1C1410;
+      --shadow:        rgba(196, 98, 45, 0.12);
+      --font-display:  'Fraunces', Georgia, serif;
+      --font-body:     'Plus Jakarta Sans', system-ui, sans-serif;
+      --radius-sm:     10px;
+      --radius-md:     14px;
+      --radius-lg:     20px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    html {
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-main);
+      color: var(--text-main);
+      max-width: 480px;
+      margin: 0 auto;
+      overflow-x: hidden;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* ===== SHIMMER ANIMATION ===== */
+    @keyframes shimmer {
+      0%   { transform: translateX(-100%) skewX(-15deg); }
+      100% { transform: translateX(250%) skewX(-15deg); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes marquee {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes pulse-ring {
+      0%   { box-shadow: 0 0 0 0 rgba(196, 98, 45, 0.4); }
+      70%  { box-shadow: 0 0 0 10px rgba(196, 98, 45, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(196, 98, 45, 0); }
+    }
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 17px 24px;
+      border: none;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 18px var(--shadow);
+      animation: pulse-ring 2.8s ease infinite;
+    }
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
+      animation: shimmer 2.2s ease infinite;
+    }
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: none;
+      opacity: 1;
+    }
+    .btn-secondary:hover { background: rgba(196,98,45,0.06); }
+
+    /* ===== 1. URGENCY BAR ===== */
+    .urgency-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--primary);
+      overflow: hidden;
+      height: 36px;
+      display: flex;
+      align-items: center;
+    }
+    .urgency-track {
+      display: flex;
+      white-space: nowrap;
+      animation: marquee 18s linear infinite;
+      will-change: transform;
+    }
+    .urgency-track span {
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 0 40px;
+    }
+
+    /* ===== 2. HERO ===== */
+    .hero {
+      background: var(--bg-main);
+      padding: 36px 20px 40px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-light);
+      border: 1px solid var(--border);
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 18px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .hero-sub {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 22px;
+      padding: 0 4px;
+    }
+    .trust-inline {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #EEF7F2;
+      border: 1px solid #C5DFD0;
+      color: var(--trust-green);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+    .hero-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .hero-btn-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* ===== 3. VIDEO SECTION ===== */
+    .section-video {
+      background: var(--dark-bg);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .video-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(196,98,45,0.18);
+      border: 1px solid rgba(196,98,45,0.4);
+      color: #E8895A;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 100px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .section-video h2 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 900;
+      color: #FBF8F5;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .section-video h2 em {
+      font-style: italic;
+      color: #E8895A;
+    }
+    .section-video p {
+      font-size: 14px;
+      color: #C5AFA4;
+      line-height: 1.65;
+      margin-bottom: 28px;
+    }
+    .video-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .video-card {
+      background: #2A1E18;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.07);
+      padding: 0;
+    }
+    .video-thumb {
+      position: relative;
+      width: 100%;
+      background: #000;
+      overflow: hidden;
+      display: block;
+      margin: 0;
+    }
+    .video-thumb-bikini  { background: linear-gradient(135deg, #3D2314 0%, #6B3420 50%, #5A4535 100%); }
+    .video-thumb-bag     { background: linear-gradient(135deg, #1F2D2A 0%, #2D4A3A 50%, #3A5545 100%); }
+    .video-thumb-dress   { background: linear-gradient(135deg, #2A1A30 0%, #4A2560 50%, #3A2040 100%); }
+    .video-thumb-emoji {
+      font-size: 48px;
+      opacity: 0.6;
+    }
+    .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #C4622D;
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 22px;
+      font-size: 14px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .play-btn:hover {
+      background: #9B3A1E;
+      transform: translate(-50%, -50%) scale(1.04);
+    }
+    .video-duration {
+      position: absolute;
+      bottom: 8px;
+      right: 10px;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    .video-card-info {
+      padding: 14px 16px;
+      text-align: left;
+    }
+    .video-card-label {
+      display: inline-block;
+      background: rgba(196,98,45,0.2);
+      color: #E8895A;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .video-card-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #FBF8F5;
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+    .video-card-meta {
+      font-size: 12px;
+      color: #8A7060;
+    }
+    .video-section-footer {
+      margin-top: 22px;
+      font-size: 13px;
+      color: #8A7060;
+      font-style: italic;
+    }
+
+    /* ===== 4. CATEGORIES ===== */
+    .section-categories {
+      background: var(--bg-main);
+      padding: 48px 0;
+      text-align: center;
+      overflow: hidden;
+      width: 100%;
+    }
+    .section-categories .section-header {
+      padding: 0 20px;
+      margin-bottom: 32px;
+    }
+    .section-label {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    /* Carrosseis */
+    .carousel-category-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 0 20px;
+      margin-bottom: 10px;
+      display: block;
+      text-align: left;
+    }
+    .carousel-wrapper {
+      overflow: hidden;
+      width: 100%;
+      max-width: 100vw;
+      padding: 6px 0;
+      margin-bottom: 32px;
+    }
+    .carousel-track {
+      display: flex;
+      gap: 8px;
+      width: max-content;
+      animation: scroll-infinite 40s linear infinite;
+    }
+    .carousel-track.reverse {
+      animation-direction: reverse;
+      animation-duration: 45s;
+    }
+    @keyframes scroll-infinite {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .carousel-item {
+      min-width: 120px;
+      max-width: 120px;
+      aspect-ratio: 3 / 4;
+      border-radius: 12px;
+      overflow: hidden;
+      flex-shrink: 0;
+      position: relative;
+    }
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .carousel-video-badge {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      background: #C4622D;
+      color: #fff;
+      font-size: 9px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
+    /* Card final */
+    .cat-final-card {
+      background: linear-gradient(135deg, #9B3A1E, #C4622D);
+      border-radius: 16px;
+      margin: 0 20px 8px;
+      padding: 28px 20px;
+      text-align: center;
+      color: #fff;
+    }
+    .cat-final-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+    .cat-final-card p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 20px;
+    }
+    .cat-final-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--primary-dark);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+      transition: transform 0.18s ease;
+    }
+    .cat-final-btn:active { transform: scale(0.97); }
+
+    /* ===== 5. FOR WHOM ===== */
+    .section-forwhom {
+      background: #F5EDE4;
+      padding: 48px 20px;
+    }
+    .section-forwhom .section-title { text-align: center; }
+    .forwhom-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .forwhom-card {
+      background: var(--bg-main);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 10px var(--shadow);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .forwhom-icon {
+      font-size: 26px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .forwhom-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 5px;
+    }
+    .forwhom-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ===== 6. TESTIMONIALS ===== */
+    .section-testimonials {
+      background: var(--bg-main);
+      padding: 48px 0;
+      overflow: hidden;
+      width: 100%;
+      max-width: 100vw;
+    }
+    .section-testimonials .inner {
+      padding: 0 20px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .testimonials-scroll-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+      padding: 0 20px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .testimonial-wrapper {
+      overflow: hidden;
+      width: 100%;
+      max-width: 100vw;
+      padding: 6px 0 12px;
+    }
+    .testimonials-track {
+      display: flex;
+      gap: 12px;
+      width: max-content;
+      animation: scroll-depo 30s linear infinite;
+    }
+    @keyframes scroll-depo {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .testimonial-card {
+      min-width: 78vw;
+      max-width: 78vw;
+      flex-shrink: 0;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .testimonial-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .wpp-card {
+      min-width: 270px;
+      background: #ECE5DD;
+      border-radius: 12px;
+      overflow: hidden;
+      scroll-snap-align: start;
+      flex-shrink: 0;
+      box-shadow: 0 3px 14px rgba(0,0,0,0.12);
+    }
+    .wpp-header {
+      background: #075E54;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .wpp-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+      /* SUBSTITUIR: colocar foto real da cliente aqui */
+    }
+    .wpp-name {
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .wpp-status {
+      color: rgba(255,255,255,0.65);
+      font-size: 11px;
+    }
+    .wpp-body {
+      padding: 14px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .wpp-bubble {
+      background: #fff;
+      border-radius: 0 10px 10px 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #1C1410;
+      line-height: 1.5;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+      position: relative;
+    }
+    .wpp-bubble::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -7px;
+      border-width: 0 8px 8px 0;
+      border-style: solid;
+      border-color: transparent #fff transparent transparent;
+    }
+    .wpp-time {
+      font-size: 11px;
+      color: #999;
+      text-align: right;
+      margin-top: 2px;
+    }
+    .wpp-placeholder-note {
+      font-size: 10px;
+      color: var(--primary);
+      font-weight: 600;
+      font-style: italic;
+      padding: 4px 12px 10px;
+      text-align: center;
+      background: rgba(196,98,45,0.06);
+      border-top: 1px dashed var(--border);
+    }
+    .stars-bar {
+      text-align: center;
+      padding: 22px 20px 0;
+    }
+    .stars-bar .stars {
+      font-size: 22px;
+      color: #F59E0B;
+      letter-spacing: 2px;
+    }
+    .stars-bar p {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ===== 7. GUARANTEE ===== */
+    .section-guarantee {
+      background: linear-gradient(135deg, #1A3D2A, #2D7A50);
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .guarantee-shield {
+      font-size: 64px;
+      display: block;
+      margin-bottom: 16px;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.25));
+    }
+    .section-guarantee h2 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+    .section-guarantee p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+    .guarantee-sub {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 100px;
+    }
+
+    /* ===== 8. PRICING ===== */
+    .section-pricing {
+      background: var(--bg-secondary);
+      padding: 52px 20px 56px;
+      text-align: center;
+    }
+    .section-pricing .section-title {
+      margin-bottom: 6px;
+    }
+    .section-pricing .section-sub {
+      margin-bottom: 32px;
+    }
+
+    /* Plano Básico */
+    .plan-basic {
+      background: #FFFFFF;
+      border: 1.5px solid #D4B8A8;
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin-bottom: 16px;
+      opacity: 1;
+    }
+    .plan-basic .plan-name {
+      color: var(--text-main);
+    }
+    .plan-basic .plan-price-amount {
+      color: var(--text-main);
+    }
+    .plan-basic .plan-price-period {
+      color: var(--text-muted);
+    }
+    .plan-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .plan-name {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .plan-price-wrap {
+      margin-bottom: 8px;
+    }
+    .plan-price-amount {
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .plan-price-period {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+    .plan-features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .plan-features li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .feat-check { color: var(--trust-green); font-weight: 700; font-size: 14px; }
+    .feat-cross  { color: #C0AFA4; font-weight: 700; font-size: 14px; }
+    .feat-text-muted { color: var(--text-muted); }
+    .feat-text-cross { color: #C0AFA4; text-decoration: line-through; }
+
+    /* Plano Completo */
+    .plan-complete-wrap {
+      position: relative;
+    }
+    .plan-badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: -1px;
+      box-shadow: 0 4px 14px var(--shadow);
+      position: relative;
+      z-index: 2;
+    }
+    .plan-complete {
+      background: var(--bg-main);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: 0 8px 32px var(--shadow);
+      position: relative;
+    }
+    .plan-complete .plan-label {
+      color: var(--primary-dark);
+    }
+    .plan-complete .plan-name {
+      color: var(--text-main);
+      font-size: 24px;
+    }
+    .plan-price-original {
+      font-size: 14px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+    .plan-complete .plan-price-amount {
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .plan-complete .plan-price-period {
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .plan-lifetime-badge {
+      display: inline-block;
+      background: #EEF7F2;
+      border: 1px solid #C5DFD0;
+      color: var(--trust-green);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 18px;
+    }
+    .plan-complete .plan-features { margin-bottom: 18px; }
+    .plan-complete .plan-features li { font-size: 14px; }
+    .feat-check-primary { color: var(--primary); font-weight: 700; font-size: 14px; }
+
+    /* Bonus box */
+    .bonus-box {
+      background: var(--accent-light);
+      border: 1px dashed var(--primary);
+      border-radius: var(--radius-md);
+      padding: 16px 16px 14px;
+      margin-bottom: 20px;
+    }
+    .bonus-box-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .bonus-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--text-main);
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+    }
+    .bonus-line:last-child { border-bottom: none; }
+    .bonus-line-name {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .bonus-value {
+      font-weight: 700;
+      color: var(--trust-green);
+      font-size: 12px;
+    }
+    .bonus-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      margin-top: 2px;
+    }
+    .bonus-total-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .bonus-total-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--trust-green);
+    }
+    .plan-value-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .plan-cta-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    /* ===== 9. FAQ ===== */
+    .section-faq {
+      background: var(--bg-main);
+      padding: 48px 20px;
+    }
+    .section-faq .section-title {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-main);
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px 16px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      line-height: 1.4;
+      transition: background 0.18s ease;
+    }
+    .faq-question:hover { background: var(--bg-secondary); }
+    .faq-question.open { color: var(--primary); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: var(--primary);
+      transition: transform 0.25s ease;
+      font-weight: 700;
+    }
+    .faq-question.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-answer-inner {
+      padding: 0 16px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    /* ===== 10. FINAL CTA ===== */
+    .section-final-cta {
+      background: linear-gradient(155deg, var(--primary-dark) 0%, #C4622D 60%, #D4793D 100%);
+      padding: 52px 20px;
+      text-align: center;
+    }
+    .section-final-cta h2 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 900;
+      font-style: italic;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .section-final-cta p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 28px;
+    }
+    .final-cta-btn {
+      display: block;
+      width: 100%;
+      padding: 19px 24px;
+      background: #fff;
+      color: var(--primary-dark);
+      border: none;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .final-cta-btn::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(196,98,45,0.12), transparent);
+      animation: shimmer 2.4s ease infinite;
+    }
+    .final-cta-btn:active { transform: scale(0.97); }
+    .final-trust-row {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .final-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+      font-weight: 600;
+    }
+
+    /* ===== 11. FOOTER ===== */
+    .footer {
+      background: #110D0A;
+      padding: 32px 20px;
+      text-align: center;
+    }
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: #FBF8F5;
+      margin-bottom: 6px;
+    }
+    .footer-copyright {
+      font-size: 11px;
+      color: #6B5A52;
+      margin-bottom: 14px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .footer-links a {
+      font-size: 11px;
+      color: #6B5A52;
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: #8A7060; }
+    .footer-email {
+      font-size: 12px;
+      color: #6B5A52;
+      margin-bottom: 14px;
+    }
+    /* SUBSTITUIR: inserir e-mail real */
+    .footer-security {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #6B5A52;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 100px;
+    }
+
+    /* ===== SECTION DIVIDER ===== */
+    .wave-divider {
+      display: block;
+      width: 100%;
+      height: 32px;
+      overflow: hidden;
+      line-height: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== 1. BARRA DE URGÊNCIA ===== -->
+  <div class="urgency-bar" role="banner" aria-label="Oferta especial">
+    <div class="urgency-track" aria-hidden="true">
+      <span>🔥 Oferta especial ativa — o valor pode voltar ao normal a qualquer momento &nbsp;&nbsp;&nbsp;</span>
+      <span>🔥 Oferta especial ativa — o valor pode voltar ao normal a qualquer momento &nbsp;&nbsp;&nbsp;</span>
+      <span>🔥 Oferta especial ativa — o valor pode voltar ao normal a qualquer momento &nbsp;&nbsp;&nbsp;</span>
+      <span>🔥 Oferta especial ativa — o valor pode voltar ao normal a qualquer momento &nbsp;&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== 2. HERO ===== -->
+  <section class="hero reveal">
+    <div class="hero-badge">
+      <span>📹</span>
+      <span>200 Receitas 100% em Vídeo</span>
+    </div>
+
+    <h1>
+      Biquínis, Vestidos, Bolsas e Cropeds: <em>Tudo em Vídeo,</em> Passo a Passo
+    </h1>
+
+    <p class="hero-sub">
+      Cada receita filmada do começo ao fim. Você acompanha cada ponto no vídeo — sem precisar decifrar gráfico nenhum.
+    </p>
+
+    <img
+      src="https://i.ibb.co/Nd2dyWhs/download.jpg"
+      alt="Peças de crochê — biquínis, bolsas, vestidos e cropeds"
+      style="width:100%; border-radius:16px; margin:20px 0; object-fit:cover; max-height:280px; display:block;"
+    />
+
+    <div class="trust-inline">
+      <span class="trust-pill">✓ PIX Seguro</span>
+      <span class="trust-pill">✓ Acesso Imediato</span>
+      <span class="trust-pill">✓ Garantia 7 Dias</span>
+    </div>
+
+    <div class="hero-cta-wrap">
+      <!-- SUBSTITUIR href pelo link real de checkout do Plano Completo -->
+      <a href="#planos" class="btn btn-primary">Ver as 200 Receitas em Vídeo</a>
+      <p class="hero-btn-sub">↓ a partir de R$13,90 · Acesso imediato via PIX</p>
+    </div>
+  </section>
+
+  <!-- ===== 3. SEÇÃO "NÃO É GRÁFICO, SÃO VÍDEOS" ===== -->
+  <section class="section-video reveal" aria-labelledby="video-title">
+    <div class="video-tag">▶ TUDO EM VÍDEO</div>
+
+    <h2 id="video-title">Não é gráfico. Não é PDF. <em>São vídeos.</em></h2>
+
+    <p>
+      Você vê cada ponto sendo feito na tela. Se travar em algum passo, você volta o vídeo quantas vezes quiser — sem estresse.
+    </p>
+
+    <div class="video-cards">
+
+      <!-- Card 1 -->
+      <div class="video-card">
+        <video
+          src="https://www.dropbox.com/scl/fi/5fi1tym50noy75zyaa2ue/copy_F8B91E28-D672-4A9A-835C-C8E5E2DB0086.MOV?rlkey=r2kv7hknpkvda24uei694g263&raw=1"
+          style="width:100%; height:auto; display:block;"
+          autoplay muted loop playsinline
+        ></video>
+        <div class="video-card-info">
+          <span class="video-card-label">▶ VÍDEO COMPLETO</span>
+          <p class="video-card-title">Biquíni Rendado — Tamanho PP ao GG</p>
+          <p class="video-card-meta">Incluído no Plano Completo · Vídeo passo a passo</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="video-card">
+        <video
+          src="https://www.dropbox.com/scl/fi/03dth0nm8iwm342psui7z/copy_B380F694-6DD9-40DE-A6E4-843C67579A42.MOV?rlkey=rp1mjglg0drzusn3eznf9xmj2&raw=1"
+          style="width:100%; height:auto; display:block;"
+          autoplay muted loop playsinline
+        ></video>
+        <div class="video-card-info">
+          <span class="video-card-label">▶ VÍDEO COMPLETO</span>
+          <p class="video-card-title">Bolsa Tote Premium em Crochê</p>
+          <p class="video-card-meta">Incluído no Plano Completo · Vídeo passo a passo</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="video-card">
+        <video
+          src="https://www.dropbox.com/scl/fi/0933tdfwil4d2iev708fc/copy_76108472-657B-4AD4-966A-D6472FF82E87.MOV?rlkey=vn3mqeeip3de7ftz3219eqv7f&raw=1"
+          style="width:100%; height:auto; display:block;"
+          autoplay muted loop playsinline
+        ></video>
+        <div class="video-card-info">
+          <span class="video-card-label">▶ VÍDEO COMPLETO</span>
+          <p class="video-card-title">Vestido Midi com Fenda — Verão</p>
+          <p class="video-card-meta">Incluído no Plano Completo · Vídeo passo a passo</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="video-section-footer">+ 197 receitas em vídeo no Plano Completo</p>
+  </section>
+
+  <!-- ===== 4. CATEGORIAS ===== -->
+  <section class="section-categories reveal" aria-labelledby="cat-title">
+
+    <div class="section-header">
+      <span class="section-label">O QUE VOCÊ VAI APRENDER</span>
+      <h2 class="section-title" id="cat-title">Veja os modelos que você vai aprender</h2>
+      <p class="section-sub">4 categorias que vendem o ano todo — cada uma em vídeo, passo a passo</p>
+    </div>
+
+    <!-- ===== CARROSSEL 1 — Biquínis & Cropeds (esquerda → direita) ===== -->
+    <span class="carousel-category-label">👙 Biquínis &amp; Cropeds</span>
+    <div class="carousel-wrapper" aria-label="Modelos de Biquínis e Cropeds">
+      <div class="carousel-track">
+        <!-- 10 originais -->
+        <div class="carousel-item"><img src="https://i.ibb.co/jvBhPHP5/Chat-GPT-Image-21-de-fev-de-2026-16-24-18.webp" alt="Biquíni modelo 1" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/xqcwPVDt/Gemini-Generated-Image-a43bt1a43bt1a43b.webp" alt="Biquíni modelo 2" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/dyfgHYc/Chat-GPT-Image-21-de-fev-de-2026-16-19-51.webp" alt="Biquíni modelo 3" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/RkRZf9Sg/Foto-18-10-2025-14-48-24.webp" alt="Biquíni modelo 4" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/DgvbqGTM/Chat-GPT-Image-21-de-fev-de-2026-14-51-48.webp" alt="Biquíni modelo 5" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/pvW3ztcC/Foto-18-10-2025-14-49-10.webp" alt="Biquíni modelo 6" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/vvqLZPsK/Gemini-Generated-Image-t5q46ct5q46ct5q4.webp" alt="Biquíni modelo 7" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/gMm2GHR7/Foto-18-10-2025-14-48-24-6.webp" alt="Biquíni modelo 8" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/LDvQrtNQ/Gemini-Generated-Image-opprenopprenoppr.webp" alt="Biquíni modelo 9" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/cSMhBbVW/Chat-GPT-Image-21-de-fev-de-2026-16-25-09.webp" alt="Biquíni modelo 10" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <!-- 10 duplicados para loop infinito -->
+        <div class="carousel-item"><img src="https://i.ibb.co/jvBhPHP5/Chat-GPT-Image-21-de-fev-de-2026-16-24-18.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/xqcwPVDt/Gemini-Generated-Image-a43bt1a43bt1a43b.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/dyfgHYc/Chat-GPT-Image-21-de-fev-de-2026-16-19-51.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/RkRZf9Sg/Foto-18-10-2025-14-48-24.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/DgvbqGTM/Chat-GPT-Image-21-de-fev-de-2026-14-51-48.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/pvW3ztcC/Foto-18-10-2025-14-49-10.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/vvqLZPsK/Gemini-Generated-Image-t5q46ct5q46ct5q4.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/gMm2GHR7/Foto-18-10-2025-14-48-24-6.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/LDvQrtNQ/Gemini-Generated-Image-opprenopprenoppr.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/cSMhBbVW/Chat-GPT-Image-21-de-fev-de-2026-16-25-09.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+      </div>
+    </div>
+
+    <!-- ===== CARROSSEL 2 — Vestidos (direita → esquerda) ===== -->
+    <span class="carousel-category-label">👗 Vestidos</span>
+    <div class="carousel-wrapper" aria-label="Modelos de Vestidos">
+      <div class="carousel-track reverse">
+        <!-- 10 originais -->
+        <div class="carousel-item"><img src="https://i.ibb.co/C3GzgxYM/Gemini-Generated-Image-huywtohuywtohuyw.webp" alt="Vestido modelo 1" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/p6q5hYpB/Gemini-Generated-Image-i6xc33i6xc33i6xc.webp" alt="Vestido modelo 2" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/jZjS4Pn3/Gemini-Generated-Image-muamynmuamynmuam.webp" alt="Vestido modelo 3" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/JjGw8FVh/Gemini-Generated-Image-q0dmzrq0dmzrq0dm.webp" alt="Vestido modelo 4" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/Cs1fTRdR/Gemini-Generated-Image-wdo7rqwdo7rqwdo7.webp" alt="Vestido modelo 5" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/pBLmdTkK/Gemini-Generated-Image-wt62lfwt62lfwt62.webp" alt="Vestido modelo 6" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/svC1vMvd/Foto-21-10-2025-09-37-00.webp" alt="Vestido modelo 7" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/BVMz5hWs/Gemini-Generated-Image-58z6xs58z6xs58z6.webp" alt="Vestido modelo 8" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/TD2yvfmR/Gemini-Generated-Image-bf20mhbf20mhbf20.webp" alt="Vestido modelo 9" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/84bgBvV6/Gemini-Generated-Image-en6aw3en6aw3en6a.webp" alt="Vestido modelo 10" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <!-- 10 duplicados para loop infinito -->
+        <div class="carousel-item"><img src="https://i.ibb.co/C3GzgxYM/Gemini-Generated-Image-huywtohuywtohuyw.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/p6q5hYpB/Gemini-Generated-Image-i6xc33i6xc33i6xc.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/jZjS4Pn3/Gemini-Generated-Image-muamynmuamynmuam.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/JjGw8FVh/Gemini-Generated-Image-q0dmzrq0dmzrq0dm.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/Cs1fTRdR/Gemini-Generated-Image-wdo7rqwdo7rqwdo7.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/pBLmdTkK/Gemini-Generated-Image-wt62lfwt62lfwt62.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/svC1vMvd/Foto-21-10-2025-09-37-00.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/BVMz5hWs/Gemini-Generated-Image-58z6xs58z6xs58z6.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/TD2yvfmR/Gemini-Generated-Image-bf20mhbf20mhbf20.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/84bgBvV6/Gemini-Generated-Image-en6aw3en6aw3en6a.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+      </div>
+    </div>
+
+    <!-- ===== CARROSSEL 3 — Bolsas (esquerda → direita) ===== -->
+    <span class="carousel-category-label">👜 Bolsas</span>
+    <div class="carousel-wrapper" aria-label="Modelos de Bolsas">
+      <div class="carousel-track">
+        <!-- 10 originais -->
+        <div class="carousel-item"><img src="https://i.ibb.co/qFgmRGvN/Foto-18-10-2025-13-46-40-3.webp" alt="Bolsa modelo 1" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/5XSsjqvT/Foto-18-10-2025-13-46-40-5-1.webp" alt="Bolsa modelo 2" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/hx5x4H4k/Foto-18-10-2025-13-43-20-1.webp" alt="Bolsa modelo 3" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/CKbfjmmf/Foto-18-10-2025-13-43-20-2.webp" alt="Bolsa modelo 4" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/0p4J78fy/Foto-18-10-2025-13-44-58-2.webp" alt="Bolsa modelo 5" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/PG5hDfgg/Foto-18-10-2025-13-44-58-3.webp" alt="Bolsa modelo 6" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/jZWC7bSK/Foto-18-10-2025-13-44-58-4.webp" alt="Bolsa modelo 7" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/9mnR2FHk/Foto-18-10-2025-13-44-58-5.webp" alt="Bolsa modelo 8" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/20C8H2Tb/Foto-18-10-2025-13-46-06-1.webp" alt="Bolsa modelo 9" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/NdpJ6ND5/Foto-18-10-2025-13-44-58-7.webp" alt="Bolsa modelo 10" loading="lazy"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <!-- 10 duplicados para loop infinito -->
+        <div class="carousel-item"><img src="https://i.ibb.co/qFgmRGvN/Foto-18-10-2025-13-46-40-3.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/5XSsjqvT/Foto-18-10-2025-13-46-40-5-1.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/hx5x4H4k/Foto-18-10-2025-13-43-20-1.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/CKbfjmmf/Foto-18-10-2025-13-43-20-2.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/0p4J78fy/Foto-18-10-2025-13-44-58-2.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/PG5hDfgg/Foto-18-10-2025-13-44-58-3.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/jZWC7bSK/Foto-18-10-2025-13-44-58-4.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/9mnR2FHk/Foto-18-10-2025-13-44-58-5.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/20C8H2Tb/Foto-18-10-2025-13-46-06-1.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+        <div class="carousel-item"><img src="https://i.ibb.co/NdpJ6ND5/Foto-18-10-2025-13-44-58-7.webp" alt="" loading="lazy" aria-hidden="true"><span class="carousel-video-badge">▶ PASSO A PASSO</span></div>
+      </div>
+    </div>
+
+    <!-- Card final -->
+    <div class="cat-final-card">
+      <h3>✨ E muito mais modelos</h3>
+      <p>+200 receitas em vídeo esperando por você</p>
+      <a href="#planos" class="cat-final-btn">Ver os Planos →</a>
+    </div>
+
+  </section>
+
+  <!-- ===== 5. PARA QUEM É ===== -->
+  <section class="section-forwhom reveal" aria-labelledby="forwhom-title">
+    <div style="text-align:center; margin-bottom:4px;">
+      <span class="section-label">PARA QUEM É</span>
+    </div>
+    <h2 class="section-title" id="forwhom-title">Esse produto é pra você que…</h2>
+
+    <div class="forwhom-cards">
+      <div class="forwhom-card">
+        <span class="forwhom-icon">🎓</span>
+        <div>
+          <p class="forwhom-title">Já sabe o básico e quer ir além</p>
+          <p class="forwhom-desc">Você já tem a base. Aqui você aprende modelos novos que estão na tendência e que vendem — tudo mostrado em vídeo.</p>
+        </div>
+      </div>
+
+      <div class="forwhom-card">
+        <span class="forwhom-icon">🎥</span>
+        <div>
+          <p class="forwhom-title">Cansa de tentar entender gráfico</p>
+          <p class="forwhom-desc">Esquece o gráfico. Você vê cada movimento sendo feito na câmera. Simples assim.</p>
+        </div>
+      </div>
+
+      <div class="forwhom-card">
+        <span class="forwhom-icon">💰</span>
+        <div>
+          <p class="forwhom-title">Quer transformar crochê em renda</p>
+          <p class="forwhom-desc">Os modelos foram escolhidos por demanda de mercado. São peças que as pessoas realmente compram.</p>
+        </div>
+      </div>
+
+      <div class="forwhom-card">
+        <span class="forwhom-icon">📱</span>
+        <div>
+          <p class="forwhom-title">Quer acessar no celular, quando quiser</p>
+          <p class="forwhom-desc">Acesso direto pelo celular. Você abre, escolhe o modelo e começa. Sem complicação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. DEPOIMENTOS ===== -->
+  <section class="section-testimonials reveal" aria-labelledby="test-title">
+    <div class="inner">
+      <span class="section-label">QUEM JÁ COMPROU</span>
+      <h2 class="section-title" id="test-title">Quem já comprou está amando</h2>
+      <p class="section-sub">Depoimentos reais de clientes</p>
+    </div>
+
+    <div class="testimonial-wrapper">
+      <div class="testimonials-track" aria-label="Depoimentos de clientes">
+
+        <!-- 6 originais -->
+        <div class="testimonial-card"><img src="https://i.ibb.co/hJxK4x3q/Design-sem-nome-2025-07-07-T190322-267.webp" alt="Depoimento de cliente"></div>
+        <div class="testimonial-card"><img src="https://i.ibb.co/6cfLtnM4/Design-sem-nome-2025-08-15-T131927-621.webp" alt="Depoimento de cliente"></div>
+        <div class="testimonial-card"><img src="https://i.ibb.co/q36qnQ7H/Design-sem-nome-2025-08-15-T131850-391.webp" alt="Depoimento de cliente"></div>
+        <div class="testimonial-card"><img src="https://i.ibb.co/S4zbJ6Mt/Design-sem-nome-2025-08-15-T131813-689.webp" alt="Depoimento de cliente"></div>
+        <div class="testimonial-card"><img src="https://i.ibb.co/qYB1P3cb/Design-sem-nome-2025-08-01-T210031-755.webp" alt="Depoimento de cliente"></div>
+        <div class="testimonial-card"><img src="https://i.ibb.co/ST0QV3H/Design-sem-nome-2025-07-07-T190705-067-1.webp" alt="Depoimento de cliente"></div>
+
+        <!-- 6 duplicados para loop infinito -->
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/hJxK4x3q/Design-sem-nome-2025-07-07-T190322-267.webp" alt=""></div>
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/6cfLtnM4/Design-sem-nome-2025-08-15-T131927-621.webp" alt=""></div>
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/q36qnQ7H/Design-sem-nome-2025-08-15-T131850-391.webp" alt=""></div>
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/S4zbJ6Mt/Design-sem-nome-2025-08-15-T131813-689.webp" alt=""></div>
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/qYB1P3cb/Design-sem-nome-2025-08-01-T210031-755.webp" alt=""></div>
+        <div class="testimonial-card" aria-hidden="true"><img src="https://i.ibb.co/ST0QV3H/Design-sem-nome-2025-07-07-T190705-067-1.webp" alt=""></div>
+
+      </div>
+    </div>
+
+    <div class="stars-bar">
+      <div class="stars">★★★★★</div>
+      <p>+200 alunas satisfeitas</p>
+    </div>
+  </section>
+
+  <!-- ===== 7. GARANTIA ===== -->
+  <section class="section-guarantee reveal" aria-labelledby="guarantee-title">
+    <span class="guarantee-shield" aria-hidden="true">🛡️</span>
+    <h2 id="guarantee-title">Garantia Total de 7 Dias</h2>
+    <p>
+      Se por qualquer motivo você não ficar satisfeita, basta nos enviar uma mensagem em até 7 dias e devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
+    </p>
+    <span class="guarantee-sub">Você não tem nada a perder. O risco é todo nosso.</span>
+  </section>
+
+  <!-- ===== 8. PREÇOS ===== -->
+  <section class="section-pricing reveal" id="planos" aria-labelledby="pricing-title">
+    <span class="section-label">ESCOLHA SEU PLANO</span>
+    <h2 class="section-title" id="pricing-title">Acesso agora, por muito menos do que vale</h2>
+    <p class="section-sub">Acesso imediato após o pagamento via PIX</p>
+
+    <!-- Plano Básico (âncora visual — propositalmente menor) -->
+    <div class="plan-basic" aria-label="Plano Básico">
+      <p class="plan-label">PLANO INTRODUTÓRIO</p>
+      <h3 class="plan-name">40 Receitas Mistas</h3>
+      <div class="plan-price-wrap">
+        <div class="plan-price-amount">R$13,90</div>
+      </div>
+      <p class="plan-price-period">pagamento único · acesso por 12 meses</p>
+
+      <ul class="plan-features" aria-label="O que inclui">
+        <li><span class="feat-check">✓</span> <span class="feat-text-muted">40 receitas em vídeo (10 de cada categoria)</span></li>
+        <li><span class="feat-cross">✗</span> <span class="feat-text-cross">Acesso vitalício</span></li>
+        <li><span class="feat-cross">✗</span> <span class="feat-text-cross">Grupo VIP WhatsApp</span></li>
+        <li><span class="feat-cross">✗</span> <span class="feat-text-cross">Receitas novas todo mês</span></li>
+        <li><span class="feat-cross">✗</span> <span class="feat-text-cross">Bônus exclusivos</span></li>
+        <li><span class="feat-cross">✗</span> <span class="feat-text-cross">Suporte direto</span></li>
+      </ul>
+
+      <!-- SUBSTITUIR href pelo link real de checkout do Plano Básico -->
+      <a href="#" id="btn-plano-basico" class="btn btn-secondary">Quero só o Básico</a>
+    </div>
+
+    <!-- Plano Completo (DESTAQUE PRINCIPAL) -->
+    <div class="plan-complete-wrap" aria-label="Plano Completo — mais escolhido">
+      <div style="text-align:center;">
+        <span class="plan-badge-top">⭐ MAIS ESCOLHIDO</span>
+      </div>
+      <div class="plan-complete">
+        <p class="plan-label">PLANO COMPLETO</p>
+        <h3 class="plan-name">200 Receitas + Bônus</h3>
+
+        <div class="plan-price-wrap">
+          <p class="plan-price-original">de R$97,90</p>
+          <div class="plan-price-amount">R$29,90</div>
+        </div>
+        <p class="plan-price-period">pagamento único</p>
+        <span class="plan-lifetime-badge">✓ Acesso VITALÍCIO — para sempre</span>
+
+        <ul class="plan-features" aria-label="O que inclui">
+          <li><span class="feat-check-primary">✓</span> <span>200 receitas completas em vídeo</span></li>
+          <li><span class="feat-check-primary">✓</span> <span>Todas as 4 categorias incluídas</span></li>
+          <li><span class="feat-check-primary">✓</span> <span>Acesso <strong>VITALÍCIO</strong> (para sempre)</span></li>
+          <li><span class="feat-check-primary">✓</span> <span>Grupo VIP exclusivo no WhatsApp</span></li>
+          <li><span class="feat-check-primary">✓</span> <span>Novas receitas adicionadas todo mês</span></li>
+          <li><span class="feat-check-primary">✓</span> <span>Suporte direto via WhatsApp</span></li>
+        </ul>
+
+        <!-- Stack de Bônus -->
+        <div class="bonus-box" aria-label="Bônus inclusos gratuitamente">
+          <p class="bonus-box-title">🎁 BÔNUS EXCLUSIVOS — INCLUSO GRÁTIS</p>
+
+          <div class="bonus-line">
+            <span class="bonus-line-name">📊 Guia de Precificação para Vender Crochê</span>
+            <span class="bonus-value">R$47</span>
+          </div>
+          <div class="bonus-line">
+            <span class="bonus-line-name">📸 Pack de 20 Fotos para Instagram</span>
+            <span class="bonus-value">R$37</span>
+          </div>
+          <div class="bonus-line">
+            <span class="bonus-line-name">📋 Checklist de Materiais e Fornecedores</span>
+            <span class="bonus-value">R$27</span>
+          </div>
+
+          <div class="bonus-total">
+            <span class="bonus-total-label">Total em bônus que você leva grátis:</span>
+            <span class="bonus-total-value">R$111</span>
+          </div>
+        </div>
+
+        <p class="plan-value-note">Valor total do que você recebe: <strong>mais de R$200</strong></p>
+
+        <a href="https://pay.wiapy.com/qLqlSpNrO" class="btn btn-primary" style="font-size:15px; padding:18px 20px; letter-spacing:0.02em;">
+          QUERO O PLANO COMPLETO AGORA
+        </a>
+        <p class="plan-cta-sub">Acesso imediato via PIX · Garantia de 7 dias</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. FAQ ===== -->
+  <section class="section-faq reveal" aria-labelledby="faq-title">
+    <h2 class="section-title" id="faq-title">Perguntas Frequentes</h2>
+
+    <div class="faq-list" role="list">
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+          Isso é golpe? Como sei que é seguro?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq1" role="region">
+          <p class="faq-answer-inner">
+            Não. Após o pagamento via PIX, você recebe o acesso na mesma hora por e-mail e WhatsApp. Oferecemos garantia de 7 dias — se não gostar, devolvemos tudo. Já atendemos mais de 200 clientes satisfeitas.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+          Os modelos que vi no anúncio estão realmente no produto?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq2" role="region">
+          <p class="faq-answer-inner">
+            Sim. Todos os modelos divulgados nos anúncios estão incluídos no produto. Temos 200 receitas em vídeo cobrindo biquínis, cropeds, bolsas, vestidos e conjuntos.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+          É videoaula ou é gráfico?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq3" role="region">
+          <p class="faq-answer-inner">
+            São 100% vídeos. Cada receita é um vídeo completo, filmado passo a passo. Você vê cada ponto sendo feito — sem gráfico nenhum.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+          Por quanto tempo tenho acesso?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq4" role="region">
+          <p class="faq-answer-inner">
+            No Plano Básico, o acesso é por 12 meses. No Plano Completo, o acesso é vitalício — você acessa para sempre, incluindo todas as receitas novas que adicionarmos.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+          Como vou receber o acesso?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq5" role="region">
+          <p class="faq-answer-inner">
+            Após o pagamento via PIX ser confirmado (geralmente em menos de 1 minuto), você recebe o link de acesso direto no seu WhatsApp e e-mail. É imediato.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq6">
+          E se eu não gostar?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq6" role="region">
+          <p class="faq-answer-inner">
+            Você tem 7 dias para pedir reembolso total. Sem perguntas, sem burocracia. Basta nos enviar uma mensagem.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== 10. CTA FINAL ===== -->
+  <section class="section-final-cta reveal" aria-labelledby="final-cta-title">
+    <h2 id="final-cta-title">Comece hoje e faça sua primeira peça nova esse fim de semana</h2>
+    <p>200 receitas em vídeo esperando por você</p>
+
+    <a href="https://pay.wiapy.com/qLqlSpNrO" class="final-cta-btn">QUERO ACESSO AGORA</a>
+
+    <div class="final-trust-row">
+      <span class="final-trust-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        PIX
+      </span>
+      <span class="final-trust-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Garantia 7 dias
+      </span>
+      <span class="final-trust-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Acesso Imediato
+      </span>
+    </div>
+  </section>
+
+  <!-- ===== 11. FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <p class="footer-logo">200 Receitas de Crochê em Vídeo</p>
+    <p class="footer-copyright">© 2025 Todos os direitos reservados</p>
+
+    <nav class="footer-links" aria-label="Links legais">
+      <!-- SUBSTITUIR pelos links reais de privacidade e termos -->
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Termos de Uso</a>
+    </nav>
+
+    <!-- SUBSTITUIR pelo e-mail real de contato -->
+    <p class="footer-email">contato: <a href="mailto:contatoconteudoagora@gmail.com" style="color:#8A7060;">contatoconteudoagora@gmail.com</a></p>
+
+    <span class="footer-security">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      Pagamento 100% seguro via PIX
+    </span>
+  </footer>
+
+  <script>
+    // ===== UPSELL POPUP =====
+    function recusarUpsell() {
+      document.getElementById('upsell-overlay').style.display = 'none';
+      window.location.href = 'https://pay.wiapy.com/y5mZ8povvN';
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var btnBasico  = document.getElementById('btn-plano-basico');
+      var btnUpsell  = document.getElementById('btn-upsell-yes');
+      var overlay    = document.getElementById('upsell-overlay');
+
+      if (btnBasico) {
+        btnBasico.addEventListener('click', function (e) {
+          e.preventDefault();
+          overlay.style.display = 'flex';
+        });
+      }
+
+      if (btnUpsell) {
+        btnUpsell.addEventListener('click', function (e) {
+          e.preventDefault();
+          window.location.href = 'https://pay.wiapy.com/BPqsq2vubP';
+        });
+      }
+    });
+
+    // ===== SCROLL REVEAL =====
+    (function () {
+      var elements = document.querySelectorAll('.reveal');
+      if (!elements.length) return;
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      elements.forEach(function (el) { observer.observe(el); });
+    })();
+
+    // ===== FAQ ACCORDION =====
+    (function () {
+      var questions = document.querySelectorAll('.faq-question');
+
+      questions.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var isOpen = btn.classList.contains('open');
+          var answerId = btn.getAttribute('aria-controls');
+          var answer = document.getElementById(answerId);
+
+          // Fecha todos os outros
+          questions.forEach(function (other) {
+            if (other !== btn) {
+              other.classList.remove('open');
+              other.setAttribute('aria-expanded', 'false');
+              var otherId = other.getAttribute('aria-controls');
+              var otherAnswer = document.getElementById(otherId);
+              if (otherAnswer) otherAnswer.style.maxHeight = '0';
+            }
+          });
+
+          // Toggle o atual
+          if (isOpen) {
+            btn.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            answer.style.maxHeight = '0';
+          } else {
+            btn.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+  <!-- ===== POPUP UPSELL — Plano Básico → Completo R$22,90 ===== -->
+  <div id="upsell-overlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.78); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+    <div style="background:#FFFFFF; border-radius:24px; width:100%; max-width:400px; padding:24px 20px; position:relative; overflow:hidden;">
+
+      <!-- Badge urgência -->
+      <div style="background:#C4622D; color:white; font-size:11px; font-weight:800; text-align:center; padding:7px; border-radius:10px; margin-bottom:16px; letter-spacing:0.5px;">
+        ⚡ OFERTA ESPECIAL — SÓ APARECE UMA VEZ
+      </div>
+
+      <!-- Headline -->
+      <h2 style="font-family:'Fraunces', Georgia, serif; font-size:22px; font-weight:900; color:#1C1410; text-align:center; line-height:1.2; margin-bottom:8px;">
+        Espera! Antes de continuar...
+      </h2>
+
+      <!-- Subheadline -->
+      <p style="font-size:13px; color:#8A7060; text-align:center; line-height:1.5; margin-bottom:16px;">
+        Por apenas <strong style="color:#C4622D;">R$9 a mais</strong> você leva 5x mais receitas, acesso vitalício e todos os bônus exclusivos.
+      </p>
+
+      <!-- Comparação rápida -->
+      <div style="background:#FBF8F5; border-radius:12px; padding:12px; margin-bottom:14px; font-size:12px;">
+        <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid #EAD8CC; color:#8A7060;">
+          <span>Plano Básico (sua escolha atual)</span>
+          <span style="font-weight:700;">R$13,90</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; padding:8px 0; color:#1C1410; font-weight:700;">
+          <span>✅ Plano Completo + Bônus</span>
+          <span style="color:#C4622D;">R$22,90</span>
+        </div>
+        <div style="font-size:11px; color:#2D7A50; font-weight:700; text-align:center; margin-top:4px;">
+          👉 Você leva 5x mais por apenas R$9 a mais
+        </div>
+      </div>
+
+      <!-- O que leva -->
+      <div style="font-size:12px; color:#1C1410; margin-bottom:16px; display:flex; flex-direction:column; gap:6px;">
+        <div>✅ <strong>200 receitas</strong> (vs 40 do básico)</div>
+        <div>✅ Acesso <strong>vitalício</strong> (vs 12 meses)</div>
+        <div>✅ Grupo VIP no <strong>WhatsApp</strong></div>
+        <div>✅ <strong>3 bônus</strong> exclusivos grátis</div>
+        <div>✅ Novas receitas adicionadas <strong>todo mês</strong></div>
+      </div>
+
+      <!-- Preço do popup -->
+      <div style="text-align:center; margin-bottom:16px;">
+        <span style="font-size:12px; color:#AAA; text-decoration:line-through;">de R$29,90</span>
+        <div style="font-family:'Fraunces', Georgia, serif; font-size:34px; font-weight:900; color:#C4622D; line-height:1;">R$22,90</div>
+        <div style="font-size:11px; color:#8A7060;">pagamento único · acesso imediato</div>
+      </div>
+
+      <!-- CTA principal -->
+      <a href="https://pay.wiapy.com/BPqsq2vubP" id="btn-upsell-yes" style="display:block; background:#C4622D; color:white; text-decoration:none; border-radius:14px; padding:16px; font-size:15px; font-weight:800; text-align:center; margin-bottom:10px; box-shadow:0 4px 16px rgba(196,98,45,0.35);">
+        ✅ SIM! Quero o Completo por R$22,90
+        <span style="display:block; font-size:10px; font-weight:500; opacity:0.85; margin-top:2px;">Garantia de 7 dias · Acesso imediato</span>
+      </a>
+
+      <!-- Recusar -->
+      <button onclick="recusarUpsell()" style="display:block; width:100%; background:none; border:none; font-size:11px; color:#AAA; cursor:pointer; padding:6px; text-decoration:underline; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+        Não obrigada, quero só as 40 receitas por R$13,90
+      </button>
+
+    </div>
+  </div>
+
+</body>
+</html>
