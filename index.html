@@ -1522,7 +1522,7 @@
 
         <p class="plan-value-note">Valor total do que você recebe: <strong>mais de R$200</strong></p>
 
-        <a href="https://pay.wiapy.com/qLqlSpNrO" class="btn btn-primary" style="font-size:15px; padding:18px 20px; letter-spacing:0.02em;">
+        <a href="https://pay.wiapy.com/qLqlSpNrO" id="btn-plano-completo" class="btn btn-primary" style="font-size:15px; padding:18px 20px; letter-spacing:0.02em;">
           QUERO O PLANO COMPLETO AGORA
         </a>
         <p class="plan-cta-sub">Acesso imediato via PIX · Garantia de 7 dias</p>
@@ -1616,7 +1616,7 @@
     <h2 id="final-cta-title">Comece hoje e faça sua primeira peça nova esse fim de semana</h2>
     <p>200 receitas em vídeo esperando por você</p>
 
-    <a href="https://pay.wiapy.com/qLqlSpNrO" class="final-cta-btn">QUERO ACESSO AGORA</a>
+    <a href="https://pay.wiapy.com/qLqlSpNrO" id="btn-final-cta" class="final-cta-btn">QUERO ACESSO AGORA</a>
 
     <div class="final-trust-row">
       <span class="final-trust-item">
@@ -1688,6 +1688,12 @@
       }
 
       /* btn-upsell-yes: navegação via <a href> nativo — sem e.preventDefault() */
+
+      /* Pré-seta os hrefs dos CTAs principais com as UTMs da landing page */
+      var btnPlanoCompleto = document.getElementById('btn-plano-completo');
+      var btnFinalCta = document.getElementById('btn-final-cta');
+      if (btnPlanoCompleto) btnPlanoCompleto.href = buildCheckoutUrl('https://pay.wiapy.com/qLqlSpNrO');
+      if (btnFinalCta) btnFinalCta.href = buildCheckoutUrl('https://pay.wiapy.com/qLqlSpNrO');
     });
 
     // ===== SCROLL REVEAL =====
