@@ -1655,44 +1655,39 @@
   </footer>
 
   <script>
-    // ===== REDIRECIONAMENTO CENTRALIZADO (preserva UTM/ICs) =====
-    function redirectWithParams(destination) {
-      var currentParams = window.location.search;
-      if (!currentParams) {
-        window.location.href = destination;
-        return;
-      }
-      if (destination.includes('?')) {
-        window.location.href = destination + '&' + currentParams.substring(1);
-      } else {
-        window.location.href = destination + currentParams;
-      }
+    // ===== UPSELL POPUP =====
+    /* Monta URL preservando os params da landing page */
+    function buildCheckoutUrl(base) {
+      var params = window.location.search;
+      if (!params) return base;
+      return base + (base.includes('?') ? '&' : '') + params.substring(1);
     }
 
-    // ===== UPSELL POPUP =====
+    /* Pré-seta os hrefs dos botões do popup com UTMs antes de exibir.
+       Assim o pixel vê isTrusted: true num <a href> já apontando para o checkout → IC dispara. */
+    function openUpsell() {
+      var upsellYes = document.getElementById('btn-upsell-yes');
+      var upsellNo  = document.getElementById('btn-upsell-no');
+      if (upsellYes) upsellYes.href = buildCheckoutUrl('https://pay.wiapy.com/BPqsq2vubP');
+      if (upsellNo)  upsellNo.href  = buildCheckoutUrl('https://pay.wiapy.com/y5mZ8povvN');
+      document.getElementById('upsell-overlay').style.display = 'flex';
+    }
+
     function recusarUpsell() {
-      document.getElementById('upsell-overlay').style.display = 'none';
-      redirectWithParams('https://pay.wiapy.com/y5mZ8povvN');
+      /* mantida por compatibilidade; href já pré-setado em openUpsell() */
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-      var btnBasico  = document.getElementById('btn-plano-basico');
-      var btnUpsell  = document.getElementById('btn-upsell-yes');
-      var overlay    = document.getElementById('upsell-overlay');
+      var btnBasico = document.getElementById('btn-plano-basico');
 
       if (btnBasico) {
         btnBasico.addEventListener('click', function (e) {
           e.preventDefault();
-          overlay.style.display = 'flex';
+          openUpsell();
         });
       }
 
-      if (btnUpsell) {
-        btnUpsell.addEventListener('click', function (e) {
-          e.preventDefault();
-          redirectWithParams('https://pay.wiapy.com/BPqsq2vubP');
-        });
-      }
+      /* btn-upsell-yes: navegação via <a href> nativo — sem e.preventDefault() */
     });
 
     // ===== SCROLL REVEAL =====
@@ -1806,9 +1801,9 @@
       </a>
 
       <!-- Recusar -->
-      <button onclick="recusarUpsell()" style="display:block; width:100%; background:none; border:none; font-size:11px; color:#AAA; cursor:pointer; padding:6px; text-decoration:underline; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+      <a id="btn-upsell-no" href="https://pay.wiapy.com/y5mZ8povvN" style="display:block; width:100%; background:none; border:none; font-size:11px; color:#AAA; cursor:pointer; padding:6px; text-decoration:underline; font-family:'Plus Jakarta Sans', system-ui, sans-serif; text-align:center; box-sizing:border-box;">
         Não obrigada, quero só as 40 receitas por R$13,90
-      </button>
+      </a>
 
     </div>
   </div>
