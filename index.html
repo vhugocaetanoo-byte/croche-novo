@@ -1660,7 +1660,7 @@
     function buildCheckoutUrl(base) {
       var params = window.location.search;
       if (!params) return base;
-      return base + (base.includes('?') ? '&' : '') + params.substring(1);
+      return base + (base.includes('?') ? '&' : '?') + params.substring(1);
     }
 
     /* Pré-seta os hrefs dos botões do popup com UTMs antes de exibir.
