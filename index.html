@@ -9,22 +9,12 @@
   defer
 ></script>
 <script>
-  // Utmify pixel (secundário) — carrega primeiro e seta seu pixelId
   window.pixelId = "69a4a316c6470201910f25d7";
   var utmScript = document.createElement("script");
   utmScript.setAttribute("async", "");
   utmScript.setAttribute("defer", "");
   utmScript.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
   document.head.appendChild(utmScript);
-
-  // LowTrack (primário) — sobrescreve pixelId após Utmify pixel ter lido o seu,
-  // garantindo que quando pixel.js do LowTrack executar, lê o ID correto
-  utmScript.addEventListener("load", function() {
-    window.pixelId = "lt_px_437d75330651";
-    var ltScript = document.createElement("script");
-    ltScript.setAttribute("src", "https://lowtrack.com.br/pixel.js");
-    document.head.appendChild(ltScript);
-  });
 </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
