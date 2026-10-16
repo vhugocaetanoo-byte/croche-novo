@@ -1,0 +1,6 @@
+.DS_Store
+.vercel
+.claude/
+.graphify_detect.json
+node_modules/
+*.log
